@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    height: 100vh; /* vh -> viewport heigt */
+}
+body, main, section, article {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(135deg, #ffffc4 0.000%, #ff6164 50.000%, #b00012 100.000%);
+}
+.tarjeta {
+    height: 450px;
+    width: 250px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px gray;
+    
+}
+
+.tarjeta-header {
+    height: 45%;
+}
+
+#tarjeta-imagen {
+    height: 100%;
+    width: 100%; 
+    border-radius: 5px 5px 0px 0px;
+}
+
+article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.tarjeta-body {
+    height: 40%;
+    padding: 7px;
+    text-align: center;
+    background: white;
+    
+}
+.tarjeta-subtitulo{
+    color: red;
+    font-weight: bold;
+}
+
+.tarjeta-titulo{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.tarjeta-footer{
+    height: 15%;
+    display: flex;
+    background: red;
+    color: white;
+    font-weight: 600;
+    border-radius: 0 0 10px 10px;
+}
+
+.item-footer{
+    font-size: 1.5rem;
+}
+
+.tarjeta-lecturas, .tarjeta-vistas{
+    width: 30%;
+}
+
+.tarjeta-lecturas, .tarjeta-vistas, .tarjeta-comentarios{
+    padding: 5px;
+    text-align: center;
+}
+
+.tarjeta-vistas{
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+}
+
+.item2-footer{
+    font-size: 0.75rem;
+}
